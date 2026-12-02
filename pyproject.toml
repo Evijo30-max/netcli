@@ -1,0 +1,12 @@
+[project]
+name = "netcli"
+version = "0.0.0"
+description = "Automatisation réseau en ligne de commande — projet en conception"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+netcli = "netcli.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
